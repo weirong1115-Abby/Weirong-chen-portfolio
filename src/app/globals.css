@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-muted-1: #d8d4cf;
+  --bg-muted-2: #c9c4bd;
+  --bg-warm-1: #f0e6d8;
+  --bg-warm-2: #e8d4c0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased text-bark bg-mist;
+}
